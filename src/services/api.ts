@@ -6,7 +6,7 @@ import type { Rota, CreateRotaDTO, RotaStats } from '@/types/rota';
  * Instância do Axios configurada
  */
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:3002/api',
   headers: {
     'Content-Type': 'application/json',
   },
